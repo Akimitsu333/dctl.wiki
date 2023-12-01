@@ -33,4 +33,5 @@ service-2 stop logd
 
 - dctl start \<service\>
 - dctl stop \<service\>
+- dctl restart \<service\>
 - dctl status \<service\>
